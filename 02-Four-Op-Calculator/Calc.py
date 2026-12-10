@@ -1,5 +1,5 @@
 def calc():
-    a = int(input('Enter Number: '))
+    a = float(input('Enter Number: '))
     print("")
     x = ''
     while x != '+' and x != '-' and x != '×' and x != '÷' :
@@ -8,16 +8,16 @@ def calc():
             print("")
         else:
             print('Please enter the following operators (+,-,×,÷)')
-    b = int(input('Enter Number: '))
+    b = float(input('Enter Number: '))
     print("")
     if x == '+':
-        print (a,' + ', b ,' = ',a+b)
+        print(f'{a} + {b} = {a+b}') #print (a,' + ', b ,' = ',a+b)
     elif x == '-':
-        print (a,' - ', b ,' = ',a-b)  
+        print(f'{a} - {b} = {a-b}') #print (a,' - ', b ,' = ',a-b)
     elif x == '×':
-        print (a,' × ', b ,' = ',a*b)
+        print(f'{a} × {b} = {a*b}') #print (a,' × ', b ,' = ',a*b)
     elif x == '÷':
-        print (a,' ÷ ', b ,' = ',a/b)     
+        print(f'{a} ÷ {b} = {a/b}') #print (a,' ÷ ', b ,' = ',a/b)
     else: 
         print('Please enter the following operators (+,-,×,÷)')
     print('----------------')      
