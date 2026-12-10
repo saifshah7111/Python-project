@@ -8,7 +8,7 @@ def calc():
             print("")
         else:
             print('Please enter the following operators (+,-,×,÷)')
-    b = int(input('Enter Number: '))
+    b = float(input('Enter Number: '))
     print("")
     if x == '+':
         print(f'{a} + {b} = {a+b}') #print (a,' + ', b ,' = ',a+b)
