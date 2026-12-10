@@ -1,5 +1,5 @@
 def con():
-    weight = int(input('Weight: '))
+    weight = float(input('Weight: '))
     unit = str(input('(L)bs or (K)g: ')).title()
     if unit == "L" or unit == 'Lbs' :
         converted = weight * 0.45
