@@ -3,10 +3,12 @@ def con():
     unit = str(input('(L)bs or (K)g: ')).title()
     if unit == "L" or unit == 'Lbs' :
         converted = weight * 0.45
-        print("You are", round(converted,3), "kilos")
+        #print("You are", round(converted,3), "kilos")
+        print(f'You are {round(converted,3)} kilos')
     elif unit == 'K' or unit == 'Kg':
         converted = weight / 0.45
-        print("You are", round(converted,3), "pounds")
+        #print("You are", round(converted,3), "pounds")
+        print(f'You are {round(converted,3)} pounds')
     else:
         print('Please type Kg or Lbs')    
 con()
