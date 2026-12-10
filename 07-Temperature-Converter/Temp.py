@@ -1,5 +1,5 @@
 def temp():
-    Temperature = int(input("Enter Temperature: "))
+    Temperature = float(input("Enter Temperature: "))
     Unit = str(input("In °C or °F or K: ")).upper()
     Conversion = str(input("To °C or °F or K: ")).upper()
     if (Unit == 'C' or Unit == '°C') and (Conversion == 'F' or Conversion == '°F'):
