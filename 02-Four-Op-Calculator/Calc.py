@@ -1,5 +1,5 @@
 def calc():
-    a = int(input('Enter Number: '))
+    a = float(input('Enter Number: '))
     print("")
     x = ''
     while x != '+' and x != '-' and x != '×' and x != '÷' :
