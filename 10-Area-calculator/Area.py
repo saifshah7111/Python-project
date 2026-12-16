@@ -14,9 +14,9 @@ def area():
         radius = float(input('radius of circle(cm): '))  
         print(f'Area of circle = {3.14*(radius*radius)} cm²')
     elif Area == 3:
-        tri_length = float(input('length of triangle(cm): '))  
-        tri_base = float(input('breadth of triangle(cm): ')) 
-        print(f'Area of triangle = {0.5*tri_length*tri_base} cm²') 
+        tri_height = float(input('height of triangle(cm): '))  
+        tri_base = float(input('base of triangle(cm): ')) 
+        print(f'Area of triangle = {0.5*tri_height*tri_base} cm²') 
     elif Area == 4:
         rec_length = float(input('length of rectangle(cm): '))    
         rec_breadth = float(input('breadth of rectangle(cm): '))   
